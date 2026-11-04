@@ -2,7 +2,9 @@
 
 baseSteam continues DrCyano's Steam Advantage for Minecraft 1.10.2, adding boilers, steam pipes, storage and steam-powered machines to basePower.
 
-**Edition: Minecraft 1.10.2, baseSteam `2.2.6.110021`, basePower `2.4.4.110021`.** These are maintained source versions; this manual is not a release/upload announcement.
+<img src="https://raw.githubusercontent.com/wiki/MinecraftModDevelopmentMods/baseSteam/assets/basesteam-logo.png" width="144" align="right" alt="baseSteam logo with a pressure gauge and brass valve">
+
+**Edition: Minecraft 1.10.2, baseSteam `2.2.6.110021`, basePower `2.4.4.110021`.** Download baseSteam from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/basesteam), project `1781373`.
 
 > **Boiler-house rule:** Water first, fire second, load last.
 
